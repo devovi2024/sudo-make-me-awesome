@@ -1,0 +1,4 @@
+Linux command 
+	command a. pwd = print working directory
+	command b. cat = concatenate (file content read)
+	command c. ls  = list ls -l, ls -a, ls -1h	
